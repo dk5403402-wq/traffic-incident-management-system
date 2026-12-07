@@ -29,8 +29,5 @@ I planned the pages first, then wrote the structure in HTML and the design in CS
 ## Result
 A working multi-page website that is live online through GitHub Pages.
 
-## Team
-- Himanshu
-
 ## Course
 CSE326, B.Tech Computer Science and Engineering
